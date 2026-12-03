@@ -11,6 +11,17 @@
     "category": "req"
   },
   {
+    "lvId": "lv351942358",
+    "title": "ゲーム配信（グランディア）",
+    "providerId": "14013028",
+    "providerName": "nao",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-04T07:54:42.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/defaults/blank.jpg",
+    "category": "live"
+  },
+  {
     "lvId": "lv351942319",
     "title": "【ニコゲー】みつきえ",
     "providerId": "138305355",
@@ -152,6 +163,17 @@
     "beginAt": "2026-12-04T07:52:06.000Z",
     "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/13219/132195296.jpg?1777716593",
     "category": "try"
+  },
+  {
+    "lvId": "lv351942359",
+    "title": "みんなで見よう日経平均",
+    "providerId": "17644739",
+    "providerName": "しーばー",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-04T07:55:11.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/1764/17644739.jpg?1472831427",
+    "category": "common"
   },
   {
     "lvId": "lv351942356",
@@ -437,61 +459,6 @@
     "communityName": null,
     "beginAt": "2026-12-04T07:37:23.000Z",
     "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/defaults/blank.jpg",
-    "category": "common"
-  },
-  {
-    "lvId": "lv351942314",
-    "title": "静岡県三島市の川俣美緒の治安悪い配信　「創作居酒屋ゆうが」",
-    "providerId": "145294129",
-    "providerName": "川俣美緒（旧姓平島）",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-04T07:36:20.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/defaults/blank.jpg",
-    "category": "common"
-  },
-  {
-    "lvId": "lv351942313",
-    "title": "31歳元ジャニーズジュニア　仕事おわた",
-    "providerId": "143495802",
-    "providerName": "きラり",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-04T07:36:04.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/defaults/blank.jpg",
-    "category": "common"
-  },
-  {
-    "lvId": "lv351942273",
-    "title": "【ルーキー】【絶望ニコ生工】朝枠。ドッキドキの電車Ver.♡",
-    "providerId": "145888779",
-    "providerName": "727727",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-04T07:35:40.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/14588/145888779.jpg?1794496206",
-    "category": "common"
-  },
-  {
-    "lvId": "lv351942312",
-    "title": "おは",
-    "providerId": "62300165",
-    "providerName": "さぶれ（放送用）",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-04T07:35:37.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/6230/62300165.jpg?1477264027",
-    "category": "common"
-  },
-  {
-    "lvId": "lv351942311",
-    "title": "おはよー仕事行こか",
-    "providerId": "38989379",
-    "providerName": "せるろいどのかみさま",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-04T07:34:38.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/3898/38989379.jpg?1624615474",
     "category": "common"
   }
 ]
