@@ -11,15 +11,15 @@
     "category": "req"
   },
   {
-    "lvId": "lv351963302",
-    "title": "【東方アレンジ】 Fsen 【リクエスト配信】",
-    "providerId": "40484045",
-    "providerName": "ふとさん",
+    "lvId": "lv351963331",
+    "title": "【LSD】いい夢見たい！【MAPS】",
+    "providerId": "6508582",
+    "providerName": "未確認浮遊物体",
     "communityId": null,
     "communityName": null,
-    "beginAt": "2026-12-07T04:00:05.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/4048/40484045.jpg?1771927332",
-    "category": "req"
+    "beginAt": "2026-12-07T04:18:41.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/650/6508582.jpg?1742695304",
+    "category": "live"
   },
   {
     "lvId": "lv351963341",
@@ -154,15 +154,15 @@
     "category": "live"
   },
   {
-    "lvId": "lv351963284",
-    "title": "-NTE,コメ歓迎☆雑談まったり-",
-    "providerId": "21253049",
-    "providerName": "キワム猫",
+    "lvId": "lv351963348",
+    "title": "眠れず少しだけ枠",
+    "providerId": "14061654",
+    "providerName": "織絵ハナ@ロゼ",
     "communityId": null,
     "communityName": null,
-    "beginAt": "2026-12-07T03:58:59.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/2125/21253049.jpg?1456368474",
-    "category": "live"
+    "beginAt": "2026-12-07T04:18:57.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/1406/14061654.jpg?1575090185",
+    "category": "try"
   },
   {
     "lvId": "lv351963315",
@@ -174,6 +174,28 @@
     "beginAt": "2026-12-07T04:07:38.000Z",
     "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/14301/143019998.jpg?1769180805",
     "category": "try"
+  },
+  {
+    "lvId": "lv351963348",
+    "title": "眠れず少しだけ枠",
+    "providerId": "14061654",
+    "providerName": "織絵ハナ@ロゼ",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-07T04:18:57.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/1406/14061654.jpg?1575090185",
+    "category": "common"
+  },
+  {
+    "lvId": "lv351963347",
+    "title": "ｍｅｇｕの雑談配信",
+    "providerId": "145437773",
+    "providerName": "ｍｅｇｕ",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-07T04:18:03.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/14543/145437773.jpg?1793516553",
+    "category": "common"
   },
   {
     "lvId": "lv351963346",
@@ -217,17 +239,6 @@
     "communityName": null,
     "beginAt": "2026-12-07T04:15:20.000Z",
     "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/13059/130596900.jpg?1695899292",
-    "category": "common"
-  },
-  {
-    "lvId": "lv351963340",
-    "title": "え？自民党と警察介入してんじゃないの？俺の金",
-    "providerId": "142264308",
-    "providerName": "桜のブラックジャック",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-07T04:14:11.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/14226/142264308.jpg?1796518866",
     "category": "common"
   },
   {
@@ -338,127 +349,6 @@
     "communityName": null,
     "beginAt": "2026-12-07T04:04:07.000Z",
     "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/1170/11707889.jpg?1380762109",
-    "category": "common"
-  },
-  {
-    "lvId": "lv351917123",
-    "title": "BS11【ニコニコ実況】2026年12月07日",
-    "providerId": null,
-    "providerName": "株式会社ドワンゴ",
-    "communityId": "ch2646846",
-    "communityName": "BS11（ニコニコ実況）",
-    "beginAt": "2026-12-07T04:00:00.000Z",
-    "thumbnailUrl": "https://secure-dcdn.cdn.nimg.jp/comch/channel-icon/128x128/ch2646846.jpg?1700103630",
-    "category": "common"
-  },
-  {
-    "lvId": "lv351917122",
-    "title": "NHK BS【ニコニコ実況】2026年12月07日",
-    "providerId": null,
-    "providerName": "株式会社ドワンゴ",
-    "communityId": "ch2647992",
-    "communityName": "NHK BS（ニコニコ実況）",
-    "beginAt": "2026-12-07T04:00:00.000Z",
-    "thumbnailUrl": "https://secure-dcdn.cdn.nimg.jp/comch/channel-icon/128x128/ch2647992.jpg?1724304000",
-    "category": "common"
-  },
-  {
-    "lvId": "lv351917120",
-    "title": "TOKYO MX【ニコニコ実況】2026年12月07日",
-    "providerId": null,
-    "providerName": "株式会社ドワンゴ",
-    "communityId": "ch2646485",
-    "communityName": "TOKYO MX（ニコニコ実況）",
-    "beginAt": "2026-12-07T04:00:00.000Z",
-    "thumbnailUrl": "https://secure-dcdn.cdn.nimg.jp/comch/channel-icon/128x128/ch2646485.jpg?1700103630",
-    "category": "common"
-  },
-  {
-    "lvId": "lv351917119",
-    "title": "フジテレビ【ニコニコ実況】2026年12月07日",
-    "providerId": null,
-    "providerName": "株式会社ドワンゴ",
-    "communityId": "ch2646442",
-    "communityName": "フジテレビ（ニコニコ実況）",
-    "beginAt": "2026-12-07T04:00:00.000Z",
-    "thumbnailUrl": "https://secure-dcdn.cdn.nimg.jp/comch/channel-icon/128x128/ch2646442.jpg?1700103629",
-    "category": "common"
-  },
-  {
-    "lvId": "lv351917118",
-    "title": "テレビ東京【ニコニコ実況】2026年12月07日",
-    "providerId": null,
-    "providerName": "株式会社ドワンゴ",
-    "communityId": "ch2646441",
-    "communityName": "テレビ東京（ニコニコ実況）",
-    "beginAt": "2026-12-07T04:00:00.000Z",
-    "thumbnailUrl": "https://secure-dcdn.cdn.nimg.jp/comch/channel-icon/128x128/ch2646441.jpg?1700103630",
-    "category": "common"
-  },
-  {
-    "lvId": "lv351917117",
-    "title": "TBSテレビ【ニコニコ実況】2026年12月07日",
-    "providerId": null,
-    "providerName": "株式会社ドワンゴ",
-    "communityId": "ch2646440",
-    "communityName": "TBSテレビ（ニコニコ実況）",
-    "beginAt": "2026-12-07T04:00:00.000Z",
-    "thumbnailUrl": "https://secure-dcdn.cdn.nimg.jp/comch/channel-icon/128x128/ch2646440.jpg?1700103630",
-    "category": "common"
-  },
-  {
-    "lvId": "lv351917116",
-    "title": "テレビ朝日【ニコニコ実況】2026年12月07日",
-    "providerId": null,
-    "providerName": "株式会社ドワンゴ",
-    "communityId": "ch2646439",
-    "communityName": "テレビ朝日（ニコニコ実況）",
-    "beginAt": "2026-12-07T04:00:00.000Z",
-    "thumbnailUrl": "https://secure-dcdn.cdn.nimg.jp/comch/channel-icon/128x128/ch2646439.jpg?1700103630",
-    "category": "common"
-  },
-  {
-    "lvId": "lv351917115",
-    "title": "日本テレビ【ニコニコ実況】2026年12月07日",
-    "providerId": null,
-    "providerName": "株式会社ドワンゴ",
-    "communityId": "ch2646438",
-    "communityName": "日本テレビ（ニコニコ実況）",
-    "beginAt": "2026-12-07T04:00:00.000Z",
-    "thumbnailUrl": "https://secure-dcdn.cdn.nimg.jp/comch/channel-icon/128x128/ch2646438.jpg?1700103629",
-    "category": "common"
-  },
-  {
-    "lvId": "lv351917114",
-    "title": "NHK Eテレ【ニコニコ実況】2026年12月07日",
-    "providerId": null,
-    "providerName": "株式会社ドワンゴ",
-    "communityId": "ch2646437",
-    "communityName": "NHK Eテレ（ニコニコ実況）",
-    "beginAt": "2026-12-07T04:00:00.000Z",
-    "thumbnailUrl": "https://secure-dcdn.cdn.nimg.jp/comch/channel-icon/128x128/ch2646437.jpg?1700103631",
-    "category": "common"
-  },
-  {
-    "lvId": "lv351917113",
-    "title": "NHK総合【ニコニコ実況】2026年12月07日",
-    "providerId": null,
-    "providerName": "株式会社ドワンゴ",
-    "communityId": "ch2646436",
-    "communityName": "NHK総合（ニコニコ実況）",
-    "beginAt": "2026-12-07T04:00:00.000Z",
-    "thumbnailUrl": "https://secure-dcdn.cdn.nimg.jp/comch/channel-icon/128x128/ch2646436.jpg?1700103630",
-    "category": "common"
-  },
-  {
-    "lvId": "lv351963298",
-    "title": "寝る前のおやつ",
-    "providerId": "141520418",
-    "providerName": "まーちゃん",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-07T03:58:26.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/14152/141520418.jpg?1796583651",
     "category": "common"
   }
 ]
