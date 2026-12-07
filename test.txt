@@ -11,6 +11,17 @@
     "category": "req"
   },
   {
+    "lvId": "lv351965286",
+    "title": "FF14",
+    "providerId": "46278698",
+    "providerName": "やまぼうず",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-07T16:14:39.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/4627/46278698.jpg?1423914818",
+    "category": "live"
+  },
+  {
     "lvId": "lv351965284",
     "title": "DQM4 part10 闘技場Eクラス",
     "providerId": "134758959",
@@ -198,48 +209,15 @@
     "category": "live"
   },
   {
-    "lvId": "lv351965209",
-    "title": "【Fallout76】ピストルビルドとグーパンチ 546 \"脳缶集め・後半戦\"【Steam版】",
-    "providerId": "7596753",
-    "providerName": "giblin",
+    "lvId": "lv351965283",
+    "title": "ギター弾いたりお話したりする配信【ネオ登竜門参加中】",
+    "providerId": "819897",
+    "providerName": "えちょー",
     "communityId": null,
     "communityName": null,
-    "beginAt": "2026-12-07T15:57:34.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/759/7596753.jpg?1597573286",
-    "category": "live"
-  },
-  {
-    "lvId": "lv351965215",
-    "title": "【FS25/LS25】Farming Simulator25",
-    "providerId": "1841608",
-    "providerName": "スパーク・マツナガ",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-07T15:57:00.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/184/1841608.jpg?1593180378",
-    "category": "live"
-  },
-  {
-    "lvId": "lv351965213",
-    "title": "ポケモンユナイト 自分の設定が悪いのに運営批判をしていたクズ",
-    "providerId": "100240",
-    "providerName": "まーしゃん",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-07T15:56:34.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/10/100240.jpg?1643163938",
-    "category": "live"
-  },
-  {
-    "lvId": "lv351965158",
-    "title": "(Steam) スーパーロボット大戦X #12",
-    "providerId": "94858",
-    "providerName": "ユリイカ",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-07T15:55:39.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/9/94858.jpg?1783674214",
-    "category": "live"
+    "beginAt": "2026-12-07T16:15:51.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/81/819897.jpg?1791896810",
+    "category": "try"
   },
   {
     "lvId": "lv351965273",
@@ -295,6 +273,28 @@
     "beginAt": "2026-12-07T15:58:49.000Z",
     "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/14159/141592637.jpg?1796526070",
     "category": "try"
+  },
+  {
+    "lvId": "lv351965287",
+    "title": "グッバイちゃり",
+    "providerId": "142283058",
+    "providerName": "もやっち",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-07T16:15:51.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/14228/142283058.jpg?1774980230",
+    "category": "common"
+  },
+  {
+    "lvId": "lv351965283",
+    "title": "ギター弾いたりお話したりする配信【ネオ登竜門参加中】",
+    "providerId": "819897",
+    "providerName": "えちょー",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-07T16:15:51.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/81/819897.jpg?1791896810",
+    "category": "common"
   },
   {
     "lvId": "lv351965281",
@@ -668,17 +668,6 @@
     "communityName": null,
     "beginAt": "2026-12-07T15:58:46.000Z",
     "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/65/655904.jpg?1647111775",
-    "category": "common"
-  },
-  {
-    "lvId": "lv351965212",
-    "title": "まさの試聴室",
-    "providerId": "127546254",
-    "providerName": "まさ",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-07T15:56:08.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/12754/127546254.jpg?1754236916",
     "category": "common"
   }
 ]
