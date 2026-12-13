@@ -11,26 +11,48 @@
     "category": "req"
   },
   {
-    "lvId": "lv352010583",
-    "title": "生放送クルーズ",
-    "providerId": "70969122",
-    "providerName": "生放送クルーズ",
+    "lvId": "lv352010718",
+    "title": "[Apex]",
+    "providerId": "68819605",
+    "providerName": "田中卍郎",
     "communityId": null,
     "communityName": null,
-    "beginAt": "2026-12-14T00:00:07.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/7096/70969122.jpg?1548912878",
-    "category": "req"
+    "beginAt": "2026-12-14T00:19:44.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/6881/68819605.jpg?1710046887",
+    "category": "live"
   },
   {
-    "lvId": "lv352010385",
-    "title": "VOCALOID周年曲 12/14",
-    "providerId": "9505752",
-    "providerName": "HiTo",
+    "lvId": "lv352010711",
+    "title": "【BIOHAZARD requiem】初見プレイ",
+    "providerId": "38166618",
+    "providerName": "oboron",
     "communityId": null,
     "communityName": null,
-    "beginAt": "2026-12-14T00:00:00.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/950/9505752.jpg?1276181272",
-    "category": "req"
+    "beginAt": "2026-12-14T00:19:24.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/3816/38166618.jpg?1443890705",
+    "category": "live"
+  },
+  {
+    "lvId": "lv352010714",
+    "title": "グランド・セフト・オート６",
+    "providerId": "9232291",
+    "providerName": "GSH",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-14T00:19:19.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/923/9232291.jpg?1473955911",
+    "category": "live"
+  },
+  {
+    "lvId": "lv352010704",
+    "title": "【PUKEY GODDESS SHOT TRICK】#1_9 酒飲み女神とゲロ吐き勝負！！お酒の悪魔飲むぞ！！",
+    "providerId": "129810071",
+    "providerName": "じゅげむ/星野ニア(仮)",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-14T00:18:08.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/12981/129810071.jpg?1689872647",
+    "category": "live"
   },
   {
     "lvId": "lv352010699",
@@ -129,17 +151,6 @@
     "communityName": null,
     "beginAt": "2026-12-14T00:13:01.000Z",
     "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/621/6212313.jpg?1377254760",
-    "category": "live"
-  },
-  {
-    "lvId": "lv352010674",
-    "title": "キオクシア復活祈念 ニコゲー( •̀ᄇ• ́)ﻭ✧",
-    "providerId": "121530553",
-    "providerName": "さとー",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T00:12:35.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/12153/121530553.jpg?1777957237",
     "category": "live"
   },
   {
@@ -286,17 +297,6 @@
     "category": "live"
   },
   {
-    "lvId": "lv352010622",
-    "title": "【バイオハザード4,5,6】　ハンドガン+マシンガン+手榴弾系　縛り連続ノーコン",
-    "providerId": "96646501",
-    "providerName": "あおき【第2部】",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T00:05:33.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/9664/96646501.jpg?1743397611",
-    "category": "live"
-  },
-  {
     "lvId": "lv352010614",
     "title": "SeaFantasy　2日目",
     "providerId": "200164",
@@ -418,147 +418,15 @@
     "category": "live"
   },
   {
-    "lvId": "lv352010575",
-    "title": "ゲーム超大感謝祭あとがたり【ニコニコ20周年】",
-    "providerId": "16038775",
-    "providerName": "ズミノヴァ",
+    "lvId": "lv352010713",
+    "title": "料理するBad BITCH☆",
+    "providerId": "144846041",
+    "providerName": "ｷｬｽﾊﾟｰ",
     "communityId": null,
     "communityName": null,
-    "beginAt": "2026-12-14T00:01:18.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/1603/16038775.jpg?1715245856",
-    "category": "live"
-  },
-  {
-    "lvId": "lv352010572",
-    "title": "【ダークサイド雑談】理想のデモ",
-    "providerId": "144086132",
-    "providerName": "オツまみ.ダークサイド",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T00:01:07.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/14408/144086132.jpg?1777932412",
-    "category": "live"
-  },
-  {
-    "lvId": "lv352010588",
-    "title": "モンスターハンターワイルズ：アセンダンスを内蔵GPUと例のアレで動かしてみる配信",
-    "providerId": "130541064",
-    "providerName": "arethaの秘密基地",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T00:00:41.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/13054/130541064.jpg?1694419405",
-    "category": "live"
-  },
-  {
-    "lvId": "lv352010523",
-    "title": "【星の翼】エンジョイ勢の星の翼『固定・ルムマ歓迎』",
-    "providerId": "11170661",
-    "providerName": "三濱レイ",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T00:00:24.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/1117/11170661.jpg?1747850752",
-    "category": "live"
-  },
-  {
-    "lvId": "lv352010581",
-    "title": "ゲーム超大感謝祭おつかれさまでした！",
-    "providerId": "121362635",
-    "providerName": "はまさり",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T00:00:16.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/12136/121362635.jpg?1792573371",
-    "category": "live"
-  },
-  {
-    "lvId": "lv352010555",
-    "title": "ファイアーエムブレム聖戦の系譜　初見ノーリセット",
-    "providerId": "15330121",
-    "providerName": "いたにゃん",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T00:00:00.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/1533/15330121.jpg?1308921936",
-    "category": "live"
-  },
-  {
-    "lvId": "lv352010518",
-    "title": "【雀魂 etc】 ＃３４ 雑談ながら麻雀部 ～五万点勝ち逃げするまで終われまてんてんてんてん～",
-    "providerId": "2344610",
-    "providerName": "ひぐち ともゆき",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T00:00:00.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/234/2344610.jpg?1790586180",
-    "category": "live"
-  },
-  {
-    "lvId": "lv352010495",
-    "title": "【ちょっとだけ感想】ゲーム超大感謝祭【ニコニコ20周年】",
-    "providerId": "28140446",
-    "providerName": "かるた＠blue担当",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T00:00:00.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/2814/28140446.jpg?1619661725",
-    "category": "live"
-  },
-  {
-    "lvId": "lv352010439",
-    "title": "【カービィのエアライダー】イベントのみ※画面酔い、ネタバレ注意【YouTube同時配信】",
-    "providerId": "23347747",
-    "providerName": "霧雨アリス",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T00:00:00.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/2334/23347747.jpg?1544785995",
-    "category": "live"
-  },
-  {
-    "lvId": "lv351973249",
-    "title": "【Mathch-Three】滅茶苦茶なゲーム実況【自作ゲーム】",
-    "providerId": "14171889",
-    "providerName": "馬可無序",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T00:00:00.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/1417/14171889.jpg?1760306464",
-    "category": "live"
-  },
-  {
-    "lvId": "lv352010579",
-    "title": "【コメ読上げ：琴葉葵】SILENT HILL: Townfall",
-    "providerId": "633877",
-    "providerName": "すいと",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-13T23:59:41.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/63/633877.jpg?1399264043",
-    "category": "live"
-  },
-  {
-    "lvId": "lv352010576",
-    "title": "【イベントお疲れ様会】楽しかったよな！！話そう会議室で　ゲーム超大感謝祭【ニコニコ20周年】",
-    "providerId": "22566090",
-    "providerName": "オルウェる",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-13T23:59:20.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/2256/22566090.jpg?1712844907",
-    "category": "live"
-  },
-  {
-    "lvId": "lv352010567",
-    "title": "ゲームの直ん　スイッチでレトロ　スーパードンキーコング　クリアまで　完結篇",
-    "providerId": "15329101",
-    "providerName": "ギーヌ．",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-13T23:58:36.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/1532/15329101.jpg?1796468539",
-    "category": "live"
+    "beginAt": "2026-12-14T00:18:58.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/14484/144846041.jpg?1784088031",
+    "category": "try"
   },
   {
     "lvId": "lv352010695",
@@ -627,26 +495,81 @@
     "category": "try"
   },
   {
-    "lvId": "lv352010585",
-    "title": "(𑘭ˬ𑘭)描いています",
-    "providerId": "129810583",
-    "providerName": "茜ちゃん愛好家",
+    "lvId": "lv352010717",
+    "title": "ねるまでちる",
+    "providerId": "142702915",
+    "providerName": "とく子",
     "communityId": null,
     "communityName": null,
-    "beginAt": "2026-12-14T00:00:54.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/12981/129810583.jpg?1701007312",
-    "category": "try"
+    "beginAt": "2026-12-14T00:19:30.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/14270/142702915.jpg?1767949721",
+    "category": "common"
   },
   {
-    "lvId": "lv352010564",
-    "title": "絵を描く",
-    "providerId": "132481805",
-    "providerName": "もぐら・きうい＠ニコニコ",
+    "lvId": "lv352010669",
+    "title": "※○○○※",
+    "providerId": "19048827",
+    "providerName": "kkkk13",
     "communityId": null,
     "communityName": null,
-    "beginAt": "2026-12-13T23:58:27.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/13248/132481805.jpg?1785492287",
-    "category": "try"
+    "beginAt": "2026-12-14T00:19:19.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/1904/19048827.jpg?1329227152",
+    "category": "common"
+  },
+  {
+    "lvId": "lv352010713",
+    "title": "料理するBad BITCH☆",
+    "providerId": "144846041",
+    "providerName": "ｷｬｽﾊﾟｰ",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-14T00:18:58.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/14484/144846041.jpg?1784088031",
+    "category": "common"
+  },
+  {
+    "lvId": "lv352010707",
+    "title": "好きなんだ、汚い不細工キモいと内心思われても好きなんだ",
+    "providerId": "145291227",
+    "providerName": "ハイビスタス",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-14T00:18:41.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/14529/145291227.jpg?1796901038",
+    "category": "common"
+  },
+  {
+    "lvId": "lv352010706",
+    "title": "雑談",
+    "providerId": "145555958",
+    "providerName": "わろりん",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-14T00:17:58.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/14555/145555958.jpg?1795842159",
+    "category": "common"
+  },
+  {
+    "lvId": "lv352010702",
+    "title": "【ルーキー】3度目の正直とはこのこと",
+    "providerId": "146080830",
+    "providerName": "反りあえず",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-14T00:17:44.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/defaults/blank.jpg",
+    "category": "common"
+  },
+  {
+    "lvId": "lv352010701",
+    "title": "【赤緑歌合戦2026】出場歌手発表、歌手募集、開催告知【公式サイトも完成！】12月14日",
+    "providerId": "1166147",
+    "providerName": "ちゃんこフォンデュ",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-14T00:17:28.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/116/1166147.jpg?1424438085",
+    "category": "common"
   },
   {
     "lvId": "lv352010695",
@@ -1144,17 +1067,6 @@
     "category": "common"
   },
   {
-    "lvId": "lv352010578",
-    "title": "反省する",
-    "providerId": "145949116",
-    "providerName": "ユガフ",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T00:04:33.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/14594/145949116.jpg?1795359668",
-    "category": "common"
-  },
-  {
     "lvId": "lv352010618",
     "title": "鬱",
     "providerId": "137851322",
@@ -1317,160 +1229,6 @@
     "communityName": null,
     "beginAt": "2026-12-14T00:01:31.000Z",
     "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/14293/142936884.jpg?1794682901",
-    "category": "common"
-  },
-  {
-    "lvId": "lv352010593",
-    "title": "嵐を呼ぶ！宵闇のヤキニクロード！ピロートーク",
-    "providerId": "118814002",
-    "providerName": "しらぬい",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T00:01:19.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/11881/118814002.jpg?1637316583",
-    "category": "common"
-  },
-  {
-    "lvId": "lv352010590",
-    "title": "何も分かんないけど柴又みてぇな曲を作りてぇ",
-    "providerId": "140887038",
-    "providerName": "でぶ氏",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T00:01:05.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/14088/140887038.jpg?1752588517",
-    "category": "common"
-  },
-  {
-    "lvId": "lv352010589",
-    "title": "【初見様歓迎】48G雑談",
-    "providerId": "41714932",
-    "providerName": "たまひよ",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T00:00:59.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/4171/41714932.jpg?1542539103",
-    "category": "common"
-  },
-  {
-    "lvId": "lv352010585",
-    "title": "(𑘭ˬ𑘭)描いています",
-    "providerId": "129810583",
-    "providerName": "茜ちゃん愛好家",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T00:00:54.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/12981/129810583.jpg?1701007312",
-    "category": "common"
-  },
-  {
-    "lvId": "lv352010584",
-    "title": "おは",
-    "providerId": "142114701",
-    "providerName": "るぅ",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T00:00:13.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/14211/142114701.jpg?1789045512",
-    "category": "common"
-  },
-  {
-    "lvId": "lv352010099",
-    "title": "ドル/円  為替チャート   12月14日 （月）   0時〜",
-    "providerId": "85189204",
-    "providerName": "ひなさんの代理＠副会長",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T00:00:00.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/defaults/blank.jpg",
-    "category": "common"
-  },
-  {
-    "lvId": "lv352009301",
-    "title": "【実況】海外サッカー　など",
-    "providerId": "1428775",
-    "providerName": "ガラナ",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T00:00:00.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/142/1428775.jpg?1446840409",
-    "category": "common"
-  },
-  {
-    "lvId": "lv352009168",
-    "title": "女性声を出したい（閲覧注意）（地声注意）81日目【バーチャルキャスト】",
-    "providerId": "12957855",
-    "providerName": "そらにぃ",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T00:00:00.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/1295/12957855.jpg?1618285351",
-    "category": "common"
-  },
-  {
-    "lvId": "lv351999838",
-    "title": "BS-TBS【ニコニコ実況】",
-    "providerId": "22143231",
-    "providerName": "シマネ",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T00:00:00.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/2214/22143231.jpg?1723161840",
-    "category": "common"
-  },
-  {
-    "lvId": "lv351977077",
-    "title": "避難所   肘折温泉 雪の季節へ  ※定点放送あり",
-    "providerId": "120250928",
-    "providerName": "避難所  ニコNewチャット",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T00:00:00.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/12025/120250928.jpg?1767762133",
-    "category": "common"
-  },
-  {
-    "lvId": "lv351912330",
-    "title": "『このえのこの話』【このえ配信！】",
-    "providerId": null,
-    "providerName": "インフィニア株式会社",
-    "communityId": "ch2644731",
-    "communityName": "あっとほぉーむカフェ",
-    "beginAt": "2026-12-14T00:00:00.000Z",
-    "thumbnailUrl": "https://secure-dcdn.cdn.nimg.jp/comch/channel-icon/128x128/ch2644731.jpg?1785540005",
-    "category": "common"
-  },
-  {
-    "lvId": "lv352010577",
-    "title": "登竜門イベ参加ちう！/みなさまのお力が必要です🙇‍♀️",
-    "providerId": "4423758",
-    "providerName": "いっちゃん☆",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-13T23:59:11.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/defaults/blank.jpg",
-    "category": "common"
-  },
-  {
-    "lvId": "lv352010574",
-    "title": "ねこたんのお風呂配信",
-    "providerId": "620268",
-    "providerName": "ねこたん",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-13T23:59:03.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/62/620268.jpg?1756558866",
-    "category": "common"
-  },
-  {
-    "lvId": "lv352010564",
-    "title": "絵を描く",
-    "providerId": "132481805",
-    "providerName": "もぐら・きうい＠ニコニコ",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-13T23:58:27.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/13248/132481805.jpg?1785492287",
     "category": "common"
   }
 ]
