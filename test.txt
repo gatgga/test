@@ -11,6 +11,39 @@
     "category": "req"
   },
   {
+    "lvId": "lv352011536",
+    "title": "テスト放送です",
+    "providerId": "1162030",
+    "providerName": "もやちゃん",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-14T04:16:32.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/116/1162030.jpg?1725001335",
+    "category": "live"
+  },
+  {
+    "lvId": "lv352011535",
+    "title": "FE万紫千紅　ハードクラシックノーリセ　第３部　第５区分",
+    "providerId": "1772281",
+    "providerName": "二ヶ月",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-14T04:15:56.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/177/1772281.jpg?1477753437",
+    "category": "live"
+  },
+  {
+    "lvId": "lv352011534",
+    "title": "早朝枠　学マスかVALHEIM",
+    "providerId": "22665779",
+    "providerName": "きゅーべい",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-14T04:15:28.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/2266/22665779.jpg?1748167554",
+    "category": "live"
+  },
+  {
     "lvId": "lv352011517",
     "title": "【MHWilds】βやっていく！～朝の部",
     "providerId": "6371200",
@@ -52,39 +85,6 @@
     "communityName": null,
     "beginAt": "2026-12-14T03:58:48.000Z",
     "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/2671/26717126.jpg?1791601288",
-    "category": "live"
-  },
-  {
-    "lvId": "lv352011494",
-    "title": "サーモンランか何かゲーム【ゆかりねっと】",
-    "providerId": "73497102",
-    "providerName": "まかろん",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T03:58:06.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/7349/73497102.jpg?1511871023",
-    "category": "live"
-  },
-  {
-    "lvId": "lv352011474",
-    "title": "アズールプロミリア",
-    "providerId": "27154450",
-    "providerName": "ラッド４５",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T03:56:59.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/2715/27154450.jpg?1554193140",
-    "category": "live"
-  },
-  {
-    "lvId": "lv352011480",
-    "title": "こっそりアセンダンス",
-    "providerId": "144587880",
-    "providerName": "みん太郎",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T03:56:41.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/14458/144587880.jpg?1796684631",
     "category": "live"
   },
   {
@@ -133,7 +133,7 @@
   },
   {
     "lvId": "lv352011515",
-    "title": "冬の名曲コメントして寝な",
+    "title": "開始1分くらいで3人きて5分でいなくなるヤラセです",
     "providerId": "145585752",
     "providerName": "ヤマトカケル",
     "communityId": null,
@@ -426,17 +426,6 @@
     "communityName": null,
     "beginAt": "2026-12-14T03:58:56.000Z",
     "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/3859/38594215.jpg?1730610263",
-    "category": "common"
-  },
-  {
-    "lvId": "lv352011492",
-    "title": "リラックス 作業 集中 睡眠 まったり 🌿",
-    "providerId": "129668940",
-    "providerName": "neo-RX",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-14T03:57:54.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/12966/129668940.jpg?1717473729",
     "category": "common"
   }
 ]
