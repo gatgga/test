@@ -11,6 +11,17 @@
     "category": "req"
   },
   {
+    "lvId": "lv352030454",
+    "title": "【全自動配信】艦これ動画紹介！【MMD】18,925",
+    "providerId": "35366553",
+    "providerName": "眩暈/me-my Ch.",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-17T06:22:56.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/3536/35366553.jpg?1739253735",
+    "category": "live"
+  },
+  {
     "lvId": "lv352030452",
     "title": "艦これ #1133 2026.12.17生配信プレイ[Kantai Collection live] #艦隊これくしょん",
     "providerId": "2892268",
@@ -77,17 +88,6 @@
     "category": "live"
   },
   {
-    "lvId": "lv352030436",
-    "title": "ニコニ抗菌",
-    "providerId": "87638142",
-    "providerName": "AKK-48",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-17T06:11:49.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/8763/87638142.jpg?1756000849",
-    "category": "live"
-  },
-  {
     "lvId": "lv352030435",
     "title": "【UO】 Ultima Online 第863回 【Asuka】",
     "providerId": "434772",
@@ -130,6 +130,28 @@
     "beginAt": "2026-12-17T06:08:47.000Z",
     "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/12291/122916064.jpg?1749513694",
     "category": "try"
+  },
+  {
+    "lvId": "lv352030458",
+    "title": "ベッドの上の私",
+    "providerId": "145479340",
+    "providerName": "ゲスト",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-17T06:24:47.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/defaults/blank.jpg",
+    "category": "common"
+  },
+  {
+    "lvId": "lv352030457",
+    "title": "鶏の食事",
+    "providerId": "736477",
+    "providerName": "トリー / Tory",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-17T06:24:15.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/73/736477.jpg?1710889301",
+    "category": "common"
   },
   {
     "lvId": "lv352030453",
@@ -283,28 +305,6 @@
     "communityName": null,
     "beginAt": "2026-12-17T06:08:15.000Z",
     "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/defaults/blank.jpg",
-    "category": "common"
-  },
-  {
-    "lvId": "lv352030425",
-    "title": "２ちゃんねる",
-    "providerId": "8542588",
-    "providerName": "新タモ",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-17T06:07:03.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/854/8542588.jpg?1541250165",
-    "category": "common"
-  },
-  {
-    "lvId": "lv352030423",
-    "title": "今何かと話題のテイルズオブジアビスやる",
-    "providerId": "63498322",
-    "providerName": "タチミ。",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-17T06:04:31.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/6349/63498322.jpg?1658847868",
     "category": "common"
   }
 ]
