@@ -11,8 +11,19 @@
     "category": "req"
   },
   {
+    "lvId": "lv352030477",
+    "title": "MOTHER(FC) 2回目(クリアまで寝ない枠)",
+    "providerId": "133010055",
+    "providerName": "パンキントンスルーピン",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-17T06:43:57.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/13301/133010055.jpg?1716285997",
+    "category": "live"
+  },
+  {
     "lvId": "lv352030496",
-    "title": "なんか",
+    "title": "そういえば",
     "providerId": "116143645",
     "providerName": "アホセル",
     "communityId": null,
@@ -99,17 +110,6 @@
     "category": "live"
   },
   {
-    "lvId": "lv352030454",
-    "title": "【全自動配信】艦これ動画紹介！【MMD】18,925",
-    "providerId": "35366553",
-    "providerName": "眩暈/me-my Ch.",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-17T06:22:56.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/3536/35366553.jpg?1739253735",
-    "category": "live"
-  },
-  {
     "lvId": "lv352030497",
     "title": "とりあえず起きたぞ！放送",
     "providerId": "96317622",
@@ -141,6 +141,50 @@
     "beginAt": "2026-12-17T06:31:25.000Z",
     "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/defaults/blank.jpg",
     "category": "try"
+  },
+  {
+    "lvId": "lv352030502",
+    "title": "ドラレコを付けてみる！",
+    "providerId": "2410779",
+    "providerName": "カリー",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-17T06:43:36.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/241/2410779.jpg?1767229301",
+    "category": "common"
+  },
+  {
+    "lvId": "lv352030505",
+    "title": "おはー",
+    "providerId": "139953369",
+    "providerName": "ゆっきー",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-17T06:43:19.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/13995/139953369.jpg?1778292112",
+    "category": "common"
+  },
+  {
+    "lvId": "lv352030503",
+    "title": "眠い…仕事行きたくねぇ",
+    "providerId": "135372909",
+    "providerName": "唐揚げ定食398円",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-17T06:42:25.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/13537/135372909.jpg?1729519468",
+    "category": "common"
+  },
+  {
+    "lvId": "lv352030501",
+    "title": "パチ＆スロ雑談所",
+    "providerId": "129626439",
+    "providerName": "寝ハゲ（キハダ）",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2026-12-17T06:41:26.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/12962/129626439.jpg?1687694727",
+    "category": "common"
   },
   {
     "lvId": "lv352030499",
@@ -437,28 +481,6 @@
     "communityName": null,
     "beginAt": "2026-12-17T06:26:17.000Z",
     "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/14517/145170117.jpg?1790953549",
-    "category": "common"
-  },
-  {
-    "lvId": "lv352030458",
-    "title": "ベッドの上の私",
-    "providerId": "145479340",
-    "providerName": "ゲスト",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-17T06:24:47.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/defaults/blank.jpg",
-    "category": "common"
-  },
-  {
-    "lvId": "lv352030457",
-    "title": "鶏の食事",
-    "providerId": "736477",
-    "providerName": "トリー / Tory",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2026-12-17T06:24:15.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/73/736477.jpg?1710889301",
     "category": "common"
   }
 ]
