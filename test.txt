@@ -11,6 +11,17 @@
     "category": "req"
   },
   {
+    "lvId": "lv352151105",
+    "title": "【Vキャス】NETalkOzisan",
+    "providerId": "5080180",
+    "providerName": "hikari",
+    "communityId": null,
+    "communityName": null,
+    "beginAt": "2027-01-03T04:40:31.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/defaults/blank.jpg",
+    "category": "live"
+  },
+  {
     "lvId": "lv352151092",
     "title": "【同時配信】金いくらを集めるばいと。キケマ連合周回。",
     "providerId": "17925342",
@@ -41,28 +52,6 @@
     "communityName": null,
     "beginAt": "2027-01-03T04:24:26.000Z",
     "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/1771/17712773.jpg?1796223990",
-    "category": "live"
-  },
-  {
-    "lvId": "lv352151093",
-    "title": "朝までだらだら30分タイム時間",
-    "providerId": "13419841",
-    "providerName": "OPA.",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2027-01-03T04:21:56.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/1341/13419841.jpg?1431954830",
-    "category": "live"
-  },
-  {
-    "lvId": "lv352151082",
-    "title": "【謹賀新年】ドラクエモンスターズ４。ゆるい人向け。",
-    "providerId": "145238410",
-    "providerName": "ぴりぴりを",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2027-01-03T04:20:07.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/14523/145238410.jpg?1797246623",
     "category": "live"
   },
   {
@@ -99,26 +88,15 @@
     "category": "try"
   },
   {
-    "lvId": "lv352151094",
-    "title": "BLACKSABBATH",
-    "providerId": "138409256",
-    "providerName": "振り返ればねこすけがいる",
+    "lvId": "lv352151122",
+    "title": "おはようございます",
+    "providerId": "145169901",
+    "providerName": "あいおん2",
     "communityId": null,
     "communityName": null,
-    "beginAt": "2027-01-03T04:22:11.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/13840/138409256.jpg?1778007947",
-    "category": "try"
-  },
-  {
-    "lvId": "lv352151089",
-    "title": "おはぷげ",
-    "providerId": "95713165",
-    "providerName": "ぷげらっちょ",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2027-01-03T04:20:12.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/9571/95713165.jpg?1789686206",
-    "category": "try"
+    "beginAt": "2027-01-03T04:38:52.000Z",
+    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/defaults/blank.jpg",
+    "category": "common"
   },
   {
     "lvId": "lv352151121",
@@ -294,50 +272,6 @@
     "communityName": null,
     "beginAt": "2027-01-03T04:25:14.000Z",
     "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/12083/120838497.jpg?1768655067",
-    "category": "common"
-  },
-  {
-    "lvId": "lv352151094",
-    "title": "BLACKSABBATH",
-    "providerId": "138409256",
-    "providerName": "振り返ればねこすけがいる",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2027-01-03T04:22:11.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/13840/138409256.jpg?1778007947",
-    "category": "common"
-  },
-  {
-    "lvId": "lv352151085",
-    "title": "介護&作業枠『原稿とか絵とか執筆中』～620ページ目",
-    "providerId": "16707802",
-    "providerName": "冥土院へる@深夜放送",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2027-01-03T04:21:08.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/1670/16707802.jpg?1432913774",
-    "category": "common"
-  },
-  {
-    "lvId": "lv352151090",
-    "title": "テキトー",
-    "providerId": "97416104",
-    "providerName": "オジャパめ〜ん﴾元・気合いの民﴿",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2027-01-03T04:20:48.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/9741/97416104.jpg?1687658566",
-    "category": "common"
-  },
-  {
-    "lvId": "lv352151089",
-    "title": "おはぷげ",
-    "providerId": "95713165",
-    "providerName": "ぷげらっちょ",
-    "communityId": null,
-    "communityName": null,
-    "beginAt": "2027-01-03T04:20:12.000Z",
-    "thumbnailUrl": "https://img.nicoprofile.nimg.jp/usericon/9571/95713165.jpg?1789686206",
     "category": "common"
   }
 ]
